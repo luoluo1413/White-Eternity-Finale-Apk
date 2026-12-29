@@ -1,0 +1,13 @@
+{
+    "version_code": 10,
+    "version_name": "v1.0.0",
+    "force_update": false,
+    "min_supported_version_code": 10,
+    "apk_size_bytes": 23902121,
+    "sha256": "203996a36f7b2a3efb4e2f272363184adf9e0cdabe1465e49cdc2ca0a382cd3d",
+    "changelog": "【首发正式版 v1.0.0】《星辰恋曲的白色永恒 FHD Finale -白色星之梦-》安卓端轻量包（不含游戏本体数据）。\n\n1. 独立包名 com.luoluo.whiteeternity.fd，可与本篇《白色永恒》共存互不覆盖。\n2. 支持三指点击呼出毛玻璃快捷菜单，实时调节台词字号（80%–125%）与台词字间距（-6～+8），内置 45ms 多指防误触缓冲。\n3. 引擎启动页新增台词字号/字间距实时预览框，并内置完整存档管理与崩溃日志导出。\n4. 修复立绘差分 WMP2 通道双交换导致的蓝脸问题，修复普通场景双指捏合误退出隐藏界面。\n5. 独立绑定 White-Eternity-Finale-Apk 热更新与致谢仓库（Gitee 优先 / GitHub 兜底），已启用正式签名完整性校验。",
+    "apk_urls": [
+        "https://gitee.com/luoluo1413/White-Eternity-Finale-Apk/releases/download/v1.0.0/White-Eternity-Finale-v1.0.0-updater-no-data.apk",
+        "https://github.com/luoluo1413/White-Eternity-Finale-Apk/releases/download/v1.0.0/White-Eternity-Finale-v1.0.0-updater-no-data.apk"
+    ]
+}
