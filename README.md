@@ -1,24 +1,73 @@
-# White Eternity Finale (《白色星之梦》) 发行与热更新仓
+<div align="center">
+  <h1>星辰恋曲的白色永恒 FHD Finale -白色星之梦- · Android 移植版</h1>
+  <p>White Eternity Finale · Powered by rfvp (Rust)</p>
+  <p>
+    <strong>Release v1.0.0</strong> · Android 9.0+ (arm64-v8a) · Rust / rfvp
+  </p>
+  <p>
+    <a href="#功能亮点">功能亮点</a> ·
+    <a href="#操作速查">操作速查</a> ·
+    <a href="#安装与使用">安装与使用</a> ·
+    <a href="#更新记录">更新记录</a> ·
+    <a href="#交流与反馈">交流与反馈</a>
+  </p>
+</div>
 
-> **仓库边界**：本仓仅用于存放《白色星之梦》（`com.luoluo.whiteeternity.fd`）的 **发行说明、热更新清单（`version.json`）、致谢列表（`credits.json`）与 Release APK 校验信息**。
-> - **引擎源码不在本仓**：统一维护在 `rfvp` 主仓，与白永本篇共用同一套引擎。
-> - **交付形态**：单 APK（严禁混入 `aifp_small_pack` 的 `AWBP .bin` 归档）。
+<br />
 
-## 目录说明
+> [!IMPORTANT]
+> 本项目由个人开发者落落基于 rfvp 引擎移植适配，仅供学习交流，**禁止用于任何商业用途**。
+>
+> 本仓库与 Release 仅提供**不含游戏本体资源**的轻量运行包 APK（约 22.8 MB），请自备正版游戏数据后使用。
 
-- `version.json`：热更新清单（字段与 `White-Eternity-Apk/version.json` 完全一致）
-- `credits.json`：应用内致谢 / 反馈群信息
-- `scripts/update_version_manifest.py`：根据已构建的 APK 自动计算 `apk_size_bytes` 与 `sha256` 并写入 `version.json`
+<br />
 
-## 发版前检查清单
+## 功能亮点
 
-1. 真机 E3/E4 验收通过（字体 `snow_fd.ttf`、系统栏 1.9×、标题图白边、OP 硬解音画同步、BGM 无重叠）。
-2. 使用 `scripts/update_version_manifest.py` 回填真实 `apk_size_bytes`、`sha256` 与 `apk_urls`。
-3. 核对 `version_code` 严格递增，确认签名证书与上一版一致。
-4. 先在测试设备验证更新弹窗、下载校验与覆盖安装成功，再对外推送。
+- **与本篇完全共存**：采用独立包名 `com.luoluo.whiteeternity.fd`，桌面图标、游戏数据与存档目录均和本篇《白色永恒》彻底隔离，互不覆盖。
+- **三指快捷菜单 & 实时排版调节**：剧情中三指轻点即可呼出毛玻璃快捷菜单，实时调整台词字号（80%–125%）与台词字间距（-6～+8），内置 45ms 多指防误触缓冲，呼出菜单不会顺带误翻页；引擎启动页同步提供实时预览框。
+- **画面与交互修复**：修复立绘差分通道异常导致的蓝脸问题，修复普通对话场景双指捏合误退出隐藏界面的问题。
+- **存档管理与日志导出**：内置独立大存档管理与一键导出崩溃日志，方便排查问题与备份进度。
+- **独立热更新与致谢同步**：更新源独立指向本仓库（国内优先走 Gitee 镜像、GitHub 兜底），支持 `SHA-256` 校验与正式签名完整性校验。
 
-## 使用辅助脚本
+<br />
 
-```powershell
-python scripts/update_version_manifest.py --apk "path\to\White-Eternity-Finale-v1.0.0.apk" --version-name "v1.0.0" --version-code 1 --url "https://..." --changelog "正式首发"
-```
+## 操作速查
+
+| 场景 | 操作 | 说明 |
+| :--- | :--- | :--- |
+| 正常对话 | 单指轻点 | 推进剧情 / 跳过当前打字 |
+| 快捷菜单 | 三指轻点 | 实时调节台词字号、字间距、进入存档管理或返回系统页 |
+| 系统菜单 | 右下角系统栏 | 原版 SAVE / LOAD / LOG / HIDE 等功能 |
+| 隐藏鉴赏 | 双指捏合 / 单指拖动 | CG 场景缩放与平移，左上角 `← 返回` 退出 |
+| 通用返回 | 系统返回键 / 侧滑 | 等效右键与 `Esc` |
+
+<br />
+
+## 安装与使用
+
+1. 前往 [GitHub Releases v1.0.0](https://github.com/luoluo1413/White-Eternity-Finale-Apk/releases/tag/v1.0.0)（国内也可前往同名 Gitee 镜像仓 `luoluo1413/White-Eternity-Finale-Apk`）下载 `White-Eternity-Finale-v1.0.0-updater-no-data.apk`。
+2. 首次安装后，将游戏数据包放到以下任一目录即可自动识别：
+   - `/sdcard/Download/WhiteFD_RFVP`
+   - `/sdcard/WhiteFD`
+   - `/sdcard/Games/WhiteFD_RFVP`
+3. 后续版本直接覆盖安装即可，**请勿先卸载**，以免丢失本地存档。
+
+<br />
+
+## 更新记录
+
+### [v1.0.0](https://github.com/luoluo1413/White-Eternity-Finale-Apk/releases/tag/v1.0.0)（vc10 · Latest）
+
+- 首发正式版上线，独立包名 `com.luoluo.whiteeternity.fd`，与本篇共存。
+- 新增三指毛玻璃快捷菜单（实时调节台词字号与字间距、45ms 防误触）及启动页实时预览框。
+- 修复立绘差分 WMP2 通道蓝脸问题与普通场景双指捏合误退出隐藏界面问题。
+- 独立绑定 `White-Eternity-Finale-Apk` 热更新与致谢仓库，启用正式签名完整性校验。
+
+<br />
+
+## 交流与反馈
+
+- 交流与 Bug 反馈 QQ 群：`1138719723`
+- B站主页：[space.bilibili.com/384818477](https://space.bilibili.com/384818477)
+- GitHub 主页：[github.com/luoluo1413](https://github.com/luoluo1413)
