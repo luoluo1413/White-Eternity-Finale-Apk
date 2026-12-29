@@ -1,10 +1,12 @@
 <div align="center">
+  <img src="docs/assets/app_icon.png" width="112" height="112" alt="白色星之梦 应用图标" />
   <h1>星辰恋曲的白色永恒 FHD Finale -白色星之梦- · Android 移植版</h1>
   <p>White Eternity Finale · Powered by rfvp (Rust)</p>
   <p>
     <strong>Release v1.0.0</strong> · Android 9.0+ (arm64-v8a) · Rust / rfvp
   </p>
   <p>
+    <a href="#视觉预览">视觉预览</a> ·
     <a href="#功能亮点">功能亮点</a> ·
     <a href="#操作速查">操作速查</a> ·
     <a href="#安装与使用">安装与使用</a> ·
@@ -19,6 +21,23 @@
 > 本项目由个人开发者落落基于 rfvp 引擎移植适配，仅供学习交流，**禁止用于任何商业用途**。
 >
 > 本仓库与 Release 仅提供**不含游戏本体资源**的轻量运行包 APK（约 22.8 MB），请自备正版游戏数据后使用。
+
+<br />
+
+## 视觉预览
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/assets/splash_notice.png" alt="白色星之梦 安卓版启动页声明与提示" /><br />
+      <sub>启动页 · 免费声明、官方渠道与三指菜单提示</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/assets/bg_launcher_hero.jpg" alt="白色星之梦 启动器主视觉背景" /><br />
+      <sub>启动器主视觉 · 独立适配图标与满屏背景</sub>
+    </td>
+  </tr>
+</table>
 
 <br />
 
