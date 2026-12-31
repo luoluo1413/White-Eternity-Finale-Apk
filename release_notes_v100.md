@@ -6,8 +6,8 @@
 - 文件名：`White-Eternity-Finale-v1.0.0-updater-no-data.apk`
 - 包名：`com.luoluo.whiteeternity.fd`（可与本篇《白色永恒》共存）
 - 版本：`v1.0.0`（`versionCode = 10`）
-- 大小：`23,902,123 B`（`22.79 MB`）
-- SHA-256：`f830122cb80d4a9d35668f12be319bff01601048be081059ab2642b139c9686e`
+- 大小：`23,951,281 B`（`22.84 MB`）
+- SHA-256：`7b3700ade80e4eaccf13f33dc6fb60b9f95dd5a6198eac1aac8e8c9a8b1c1986`
 
 ### 更新内容
 1. 独立包名 `com.luoluo.whiteeternity.fd`，与本篇《白色永恒》数据、存档、桌面图标完全隔离，互不覆盖。
