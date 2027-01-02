@@ -1,13 +1,13 @@
 {
-    "version_code": 11,
-    "version_name": "v1.0.1",
+    "version_code": 12,
+    "version_name": "v1.0.2",
     "force_update": false,
     "min_supported_version_code": 10,
-    "apk_size_bytes": 23969583,
-    "sha256": "da7c8494d34c31177ae4940e88057068d0208fa4c9adc3d79f52067367b227b2",
-    "changelog": "【正式版 v1.0.1】22 MB 小包直修左下角小立绘蓝脸 + 零解压 1× 存储与无缝小包热更新。\n\n1. 引擎端自动兼容旧版 v1.0.0 的 graph.bin（160 组左下角小立绘 WMP2 通道自动修正），老玩家只需应用内直接更新本 22.8 MB 小包即可彻底修好蓝脸，无需重新下载完整包。\n2. 完整包升级为「零解压 1× 直读」架构（装完仅占约 2.46 GB），同时支持收到轻量热更新时自动安全迁出资源再覆盖安装，全程 1× 空间且保留全部存档。\n3. 完整保留正式签名完整性校验与 OP 零拷贝播放。",
+    "apk_size_bytes": 23969589,
+    "sha256": "60df48b2abf9d334bdee1815900e26193b24567e5eb93337a0e96569ca3fcc6f",
+    "changelog": "【正式版 v1.0.2】彻底修复旧版 v1.0.0 玩家小包更新后左下角小立绘仍发蓝的问题。\n\n1. 修正了 v1.0.1 中 VFS 读取路径未命中旧版 graph.bin（98,326,844 B）WMP2 自动转码标记的问题，现已在 Vfs::read_file 实际贴图加载路径生效。\n2. 已装 v1.0.0 / v1.0.1 的玩家直接应用内更新本 22.86 MB 小包覆盖安装，左下角人物小立绘蓝脸立即恢复正常，无需重新下载 2.28 GB 完整包。",
     "apk_urls": [
-        "https://gitee.com/luoluo1413/White-Eternity-Finale-Apk/releases/download/v1.0.1/White-Eternity-Finale-v1.0.1-updater-no-data.apk",
-        "https://github.com/luoluo1413/White-Eternity-Finale-Apk/releases/download/v1.0.1/White-Eternity-Finale-v1.0.1-updater-no-data.apk"
+        "https://gitee.com/luoluo1413/White-Eternity-Finale-Apk/releases/download/v1.0.2/White-Eternity-Finale-v1.0.2-updater-no-data.apk",
+        "https://github.com/luoluo1413/White-Eternity-Finale-Apk/releases/download/v1.0.2/White-Eternity-Finale-v1.0.2-updater-no-data.apk"
     ]
 }
