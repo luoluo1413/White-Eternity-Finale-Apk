@@ -1,13 +1,13 @@
 {
-    "version_code": 10,
-    "version_name": "v1.0.0",
+    "version_code": 11,
+    "version_name": "v1.0.1",
     "force_update": false,
     "min_supported_version_code": 10,
-    "apk_size_bytes": 23951281,
-    "sha256": "7b3700ade80e4eaccf13f33dc6fb60b9f95dd5a6198eac1aac8e8c9a8b1c1986",
-    "changelog": "【首发正式版 v1.0.0】《星辰恋曲的白色永恒 FHD Finale -白色星之梦-》安卓端轻量包（不含游戏本体数据）。\n\n1. 独立包名 com.luoluo.whiteeternity.fd，可与本篇《白色永恒》共存互不覆盖。\n2. 完整包升级为「零解压 1× 直读」架构，装完仅占约 2.46 GB（不再双倍占用 4.88 GB），首次启动秒进且完整保留签名完整性校验。\n3. 支持三指轻点呼出毛玻璃快捷菜单，实时调节台词字号（80%–125%）与台词字间距（-6～+8），内置 45ms 多指防误触缓冲。\n4. 引擎启动页内置台词字号/字间距实时预览框，并内置完整存档管理与崩溃日志导出。\n5. 修复立绘差分 WMP2 通道双交换导致的蓝脸问题，修复普通场景双指捏合误退出隐藏界面。",
+    "apk_size_bytes": 23969583,
+    "sha256": "34ecb0fccd5429bd5f7a9b1ed2baf2aea5dd72fb1b71a3fbb0827e9997664cbd",
+    "changelog": "【正式版 v1.0.1】修复左下角小立绘蓝脸 + 零解压 1× 存储架构。\n\n1. 修复 graph.bin 内 160 组左下角人物小立绘差分（WMP2）通道异常导致的蓝脸问题（完整包已同步更新；使用外置数据目录的玩家替换 graph.bin 即可）。\n2. 完整包升级为「零解压 1× 直读」架构，装完仅占约 2.46 GB（不再双倍占用 4.88 GB），首次启动秒进且完整保留签名完整性校验与 OP 零拷贝播放。\n3. 内置防误覆盖保护，避免免解压完整包被无数据轻量包覆盖。",
     "apk_urls": [
-        "https://gitee.com/luoluo1413/White-Eternity-Finale-Apk/releases/download/v1.0.0/White-Eternity-Finale-v1.0.0-updater-no-data.apk",
-        "https://github.com/luoluo1413/White-Eternity-Finale-Apk/releases/download/v1.0.0/White-Eternity-Finale-v1.0.0-updater-no-data.apk"
+        "https://gitee.com/luoluo1413/White-Eternity-Finale-Apk/releases/download/v1.0.1/White-Eternity-Finale-v1.0.1-updater-no-data.apk",
+        "https://github.com/luoluo1413/White-Eternity-Finale-Apk/releases/download/v1.0.1/White-Eternity-Finale-v1.0.1-updater-no-data.apk"
     ]
 }
