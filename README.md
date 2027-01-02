@@ -3,7 +3,7 @@
   <h1>星辰恋曲的白色永恒 FHD Finale -白色星之梦- · Android 移植版</h1>
   <p>White Eternity Finale · Powered by rfvp (Rust)</p>
   <p>
-    <strong>Release v1.0.0</strong> · Android 9.0+ (arm64-v8a) · Rust / rfvp
+    <strong>Release v1.0.1</strong> · Android 9.0+ (arm64-v8a) · Rust / rfvp
   </p>
   <p>
     <a href="#视觉预览">视觉预览</a> ·
@@ -65,7 +65,7 @@
 
 ## 安装与使用
 
-1. 前往 [GitHub Releases v1.0.0](https://github.com/luoluo1413/White-Eternity-Finale-Apk/releases/tag/v1.0.0)（国内也可前往同名 Gitee 镜像仓 `luoluo1413/White-Eternity-Finale-Apk`）下载 `White-Eternity-Finale-v1.0.0-updater-no-data.apk`。
+1. 前往 [GitHub Releases v1.0.1](https://github.com/luoluo1413/White-Eternity-Finale-Apk/releases/tag/v1.0.1)（国内也可前往同名 Gitee 镜像仓 `luoluo1413/White-Eternity-Finale-Apk`）下载 `White-Eternity-Finale-v1.0.1-updater-no-data.apk`。
 2. 首次安装后，将游戏数据包放到以下任一目录即可自动识别：
    - `/sdcard/Download/WhiteFD_RFVP`
    - `/sdcard/WhiteFD`
@@ -76,7 +76,12 @@
 
 ## 更新记录
 
-### [v1.0.0](https://github.com/luoluo1413/White-Eternity-Finale-Apk/releases/tag/v1.0.0)（vc10 · Latest）
+### [v1.0.1](https://github.com/luoluo1413/White-Eternity-Finale-Apk/releases/tag/v1.0.1)（vc11 · Latest）
+
+- **小包直修左下角小立绘蓝脸**：引擎自动识别并修正旧版 `v1.0.0` `graph.bin` 内 160 组 WMP2 表情差分通道，老玩家仅需应用内更新 `22.86 MB` 轻量包即可直接修复，无需重新下载完整包。
+- **零解压 1× 存储 + 无缝小包覆盖更新**：完整包装完仅占约 `2.46 GB`（告别 `4.88 GB` 双倍占用），首次启动秒进，收到轻量热更新时自动安全迁出资源再覆盖安装并保留全部存档。
+
+### [v1.0.0](https://github.com/luoluo1413/White-Eternity-Finale-Apk/releases/tag/v1.0.0)（vc10）
 
 - 首发正式版上线，独立包名 `com.luoluo.whiteeternity.fd`，与本篇共存。
 - 新增三指毛玻璃快捷菜单（实时调节台词字号与字间距、45ms 防误触）及启动页实时预览框。
