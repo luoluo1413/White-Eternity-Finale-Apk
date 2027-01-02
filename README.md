@@ -3,7 +3,9 @@
   <h1>星辰恋曲的白色永恒 FHD Finale -白色星之梦- · Android 移植版</h1>
   <p>White Eternity Finale · Powered by rfvp (Rust)</p>
   <p>
-    <strong>Release v1.0.1</strong> · Android 9.0+ (arm64-v8a) · Rust / rfvp
+    <img src="docs/assets/badge_release.svg" alt="Release v1.0.1" />&nbsp;
+    <img src="docs/assets/badge_platform.svg" alt="Android 9.0+ arm64-v8a" />&nbsp;
+    <img src="docs/assets/badge_engine.svg" alt="Rust rfvp" />
   </p>
   <p>
     <a href="#视觉预览">视觉预览</a> ·
